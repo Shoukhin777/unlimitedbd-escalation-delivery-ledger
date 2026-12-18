@@ -1,0 +1,119 @@
+[
+  [
+    {
+      "now": 100,
+      "alerts": [
+        "a"
+      ],
+      "channels": [
+        "desktop",
+        "push"
+      ],
+      "cooldown": 30,
+      "previous": {}
+    },
+    {
+      "send": [
+        "desktop",
+        "push"
+      ],
+      "clear": false
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "alerts": [],
+      "channels": [
+        "push"
+      ],
+      "cooldown": 30,
+      "previous": {}
+    },
+    {
+      "send": [],
+      "clear": true
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "alerts": [
+        "a",
+        "a"
+      ],
+      "channels": [
+        "push"
+      ],
+      "cooldown": 30,
+      "previous": {}
+    },
+    null
+  ],
+  [
+    {
+      "now": 100,
+      "alerts": [
+        "a"
+      ],
+      "channels": [],
+      "cooldown": 30,
+      "previous": {}
+    },
+    null
+  ],
+  [
+    {
+      "now": 100,
+      "alerts": [
+        "a"
+      ],
+      "channels": [
+        "push"
+      ],
+      "cooldown": 0,
+      "previous": {}
+    },
+    null
+  ],
+  [
+    {
+      "now": 100,
+      "alerts": [
+        "a"
+      ],
+      "channels": [
+        "push"
+      ],
+      "cooldown": 30,
+      "previous": {
+        "digest": "old",
+        "attempt": 90,
+        "accepted": [
+          "push"
+        ]
+      }
+    },
+    {
+      "send": [
+        "push"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "alerts": [
+        "a"
+      ],
+      "channels": [
+        "push"
+      ],
+      "cooldown": 30,
+      "previous": {
+        "attempt": 101
+      }
+    },
+    null
+  ]
+]

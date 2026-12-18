@@ -1,0 +1,12 @@
+{
+  "now": 100,
+  "alerts": [
+    "a"
+  ],
+  "channels": [
+    "desktop",
+    "push"
+  ],
+  "cooldown": 30,
+  "previous": {}
+}

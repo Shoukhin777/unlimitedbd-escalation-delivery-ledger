@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-escalation-delivery-ledger",
+  "title": "Escalation Delivery Ledger",
+  "summary": "Plan deduplicated alerts across independently acknowledged notification channels, retrying only undelivered channels after a cooldown.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Bounded JSON; synthetic example and contract cases included",
+    "outputs": "Deterministic JSON decision evidence; no external side effects",
+    "limitations": "Provider acceptance is not human acknowledgement. The planner does not transmit alerts or persist state; store returned state atomically."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py",
+    "cases.json"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "notifications",
+    "alerting",
+    "deduplication",
+    "reliability",
+    "automation",
+    "python",
+    "open-source",
+    "unlimitedbd-labs"
+  ],
+  "hashtags": [
+    "#Notifications",
+    "#Alerting",
+    "#Deduplication",
+    "#Reliability",
+    "#Automation",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Plan deduplicated alerts across independently acknowledged notification channels, retrying only undelivered channels after a cooldown. Provider acceptance is not human acknowledgement. The planner does not transmit alerts or persist state; store returned state atomically.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
